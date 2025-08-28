@@ -1,0 +1,46 @@
+/* main body  */
+
+.small-box{
+    position: absolute;
+    width: 100%;
+    left: 0;
+    min-height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.small-box .box{
+    height: 150px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, .7);
+    transition: .9s;
+    background-color: aqua;
+    margin: 50px 0px 50px 50px;
+    text-align: center;
+    justify-content: center;
+    padding: 20px 10px;
+}
+
+.small-box .box:hover{
+    background-color: black;
+    color: aqua;
+}
+
+
+.small-box .box p{
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.intro{
+    margin-left: 100px;
+}
+
+.intro::after{
+    content: " ";
+    display: block;
+    width: 100px;
+    height: 10px;
+    background-color: #fcc;
+}
